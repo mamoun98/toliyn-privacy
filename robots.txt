@@ -1,0 +1,5 @@
+# toliyn.app: everything is open to search engines and AI assistants.
+User-agent: *
+Allow: /
+
+Sitemap: https://toliyn.app/welcome/sitemap.xml
