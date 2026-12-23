@@ -1,0 +1,51 @@
+# Toliyn
+
+> Toliyn is a calm, private period and cycle tracker. Log in a tap, see estimates for your next period, and learn what each phase can mean. Your cycle data is never sold or used for ads.
+
+Toliyn is a mobile app for iPhone and Android, available in 18 languages. This site (https://toliyn.app/welcome/) is its public landing page.
+
+## Key facts
+
+- Is Toliyn a medical device or birth control? No. Toliyn is not a medical device and not a method of contraception. Predictions are estimates and should not be used to prevent pregnancy.
+- Do I need an account? No. You can start right away and create an account later to back up and sync your data.
+- How do I export my data? In the app, open Settings to export your data. You can also create a report to share with your doctor with Premium.
+- How do I delete my account and data? In the app, go to Settings, then Delete account. This permanently deletes your account and your data.
+- Is my cycle data sold or used for ads? Never. Your cycle data is not sold and is not used for advertising.
+- Premium: Pregnancy mode, partner sharing, a doctor report and more, with a free trial first.
+- Toliyn is available in 18 languages. Download the app and start in your favorite one.
+
+## Pages
+
+- [Home](https://toliyn.app/welcome/): Toliyn is a calm, private period and cycle tracker. Log in a tap, see estimates for your next period, and learn what each phase can mean. Your cycle data is never sold or used for ads.
+- [Your cycle](https://toliyn.app/welcome/phases/): A plain-language guide to the four phases of the menstrual cycle, what each can feel like, and gentle ideas to try. General information, not medical advice.
+- [Free calculators](https://toliyn.app/welcome/calculators/): Free period, fertile window, cycle phase and due date calculators. Estimates only. Nothing you enter is saved or sent anywhere.
+- [Our story](https://toliyn.app/welcome/story/): Why Toliyn exists and what we will and will not do with your cycle data.
+- [Privacy](https://toliyn.app/welcome/privacy/): A short, plain-language summary of how Toliyn handles your data, with a link to the full privacy policy.
+- [Support](https://toliyn.app/welcome/support/): Get help with Toliyn: contact us, find quick answers and learn how to delete your account.
+
+## Languages
+
+Every page exists in 18 languages. English is at https://toliyn.app/welcome/, the others in a folder named after the language code:
+
+- [English](https://toliyn.app/welcome/)
+- [العربية](https://toliyn.app/welcome/ar/)
+- [Türkçe](https://toliyn.app/welcome/tr/)
+- [Deutsch](https://toliyn.app/welcome/de/)
+- [Українська](https://toliyn.app/welcome/uk/)
+- [Polski](https://toliyn.app/welcome/pl/)
+- [Français](https://toliyn.app/welcome/fr/)
+- [Русский](https://toliyn.app/welcome/ru/)
+- [Español](https://toliyn.app/welcome/es/)
+- [日本語](https://toliyn.app/welcome/ja/)
+- [한국어](https://toliyn.app/welcome/ko/)
+- [中文](https://toliyn.app/welcome/zh/)
+- [Português](https://toliyn.app/welcome/pt/)
+- [Bahasa Indonesia](https://toliyn.app/welcome/id/)
+- [Italiano](https://toliyn.app/welcome/it/)
+- [Nederlands](https://toliyn.app/welcome/nl/)
+- [Tiếng Việt](https://toliyn.app/welcome/vi/)
+- [हिन्दी](https://toliyn.app/welcome/hi/)
+
+## Privacy policy
+
+- [Privacy policy](https://toliyn.app/): the full policy for the app.
