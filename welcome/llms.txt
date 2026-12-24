@@ -167,6 +167,10 @@ Every page exists in 139 languages. English is at https://toliyn.app/welcome/, t
 - [བོད་སྐད།](https://toliyn.app/welcome/bo/)
 - [繁體中文](https://toliyn.app/welcome/zh-Hant/)
 
+## Optional
+
+- [Full text](https://toliyn.app/welcome/llms-full.txt): the main content of every page in one file.
+
 ## Privacy policy
 
 - [Privacy policy](https://toliyn.app/): the full policy for the app.
